@@ -67,7 +67,7 @@ The **KXApp** extension brings the same builds into VS Code: press F5 to build, 
 Install it in either of these ways:
 
 - **VS Code**: paste `vscode:extension/kxbuild.kxbuild` into your browser's address bar to open the extension page in VS Code, or search for **KXApp** in the Extensions view (`Ctrl+Shift+X`) and click *Install*.
-- **Cursor, Windsurf, VSCodium and other editors that use Open VSX**: install it from [open-vsx.org/extension/kxapp/kxapp](https://open-vsx.org/extension/kxapp/kxapp), or search for **KXApp** in the editor's Extensions view.
+- **Cursor, Windsurf, VSCodium and other editors that use Open VSX**: install it from [open-vsx.org/extension/kxbuild/kxbuild](https://open-vsx.org/extension/kxbuild/kxbuild), or search for **KXApp** in the editor's Extensions view.
 
 Features, screenshots, command-line usage and AI prompts are in [doc/en/vscode.md](doc/en/vscode.md).
 
