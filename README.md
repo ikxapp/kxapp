@@ -78,20 +78,18 @@ Claude Code, GitHub Copilot, Cursor, Codex and Windsurf can build the app, run i
 ## 📥 Install
 
 1. **Get the iOS SDK and Swift.** Download the iOS SDK and install Swift as described at the top of the [install page](https://www.kxapp.com/install.html).
-2. **Copy your install command.** Sign in on the [install page](https://www.kxapp.com/install.html) (signing up is free), copy the command for your OS, run it in a terminal and follow the prompts.
-
-The commands look like this. `YOUR_INSTALL_CODE` stands for your install code, which the install page fills in once you are signed in. Install codes expire; if yours has, copy the command again.
+2. **Run the install command.** Run the command for your OS in a terminal and follow the prompts. No account is needed: a new device can start a free trial.
 
 **Linux / macOS / WSL**
 
 ```shell
-curl -fsSL 'https://www.kxapp.com/install.sh?code=YOUR_INSTALL_CODE' | bash
+curl -fsSL https://www.kxapp.com/install.sh | bash
 ```
 
 **Windows (PowerShell)**
 
 ```powershell
-irm 'https://www.kxapp.com/install.ps1?code=YOUR_INSTALL_CODE' | iex
+irm https://www.kxapp.com/install.ps1 | iex
 ```
 
 - The default install directory is `~/kxapp` (`%USERPROFILE%\kxapp` on Windows). The installer asks first, so you can enter another absolute path. It sets `KXAPP_HOME` and adds its `bin` folder to `PATH`.
