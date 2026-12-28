@@ -66,8 +66,8 @@
 
 安装方式任选其一：
 
-- **VS Code**：把 `vscode:extension/kxbuild.kxbuild` 粘贴到浏览器地址栏，会直接在 VS Code 中打开插件页；也可以在扩展视图（`Ctrl+Shift+X`）搜索 **KXApp**，点击“安装”。
-- **Cursor、Windsurf、VSCodium 等使用 Open VSX 的编辑器**：从 [open-vsx.org/extension/kxbuild/kxbuild](https://open-vsx.org/extension/kxbuild/kxbuild) 安装，或在编辑器的扩展视图搜索 **KXApp**。
+- **VS Code**：把 `vscode:extension/kxapp.kxapp` 粘贴到浏览器地址栏，会直接在 VS Code 中打开插件页；也可以在扩展视图（`Ctrl+Shift+X`）搜索 **KXApp**，点击“安装”。
+- **Cursor、Windsurf、VSCodium 等使用 Open VSX 的编辑器**：从 [open-vsx.org/extension/kxapp/kxapp](https://open-vsx.org/extension/kxapp/kxapp) 安装，或在编辑器的扩展视图搜索 **KXApp**。
 
 功能介绍、截图、命令行用法和 AI 提示词见 [doc/zh/vscode.md](doc/zh/vscode.md)。
 
