@@ -332,16 +332,16 @@ These sample apps build and run on iPhone with kxapp from Windows, Linux or macO
 
 | Repository | What's inside |
 | --- | --- |
-| [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery) | 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData |
-| [UIKit Gallery (Objective-C)](https://github.com/kxbuild/objc-gallery) | 14 UIKit demos in Objective-C, every view built in code |
-| [Flutter Gallery](https://github.com/kxbuild/flutter-gallery) | Material and Cupertino widgets plus four complete sample apps |
-| [React Native Gallery](https://github.com/kxbuild/react-native-gallery) | 16 demos of React Native's built-in components and APIs |
-| [Expo Gallery](https://github.com/kxbuild/expo-gallery) | 22 Expo SDK modules: camera, sensors, location, SQLite and more |
-| [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery) | 21 Compose Multiplatform demos: Material 3, lists, animation, Canvas, UIKit and MapKit interop, Ktor |
-| [.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) | 53 .NET MAUI demos: layouts, controls, CollectionView, shapes, Blazor Hybrid, sensors, haptics, geolocation |
-| [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 Godot 4 demos exported to iOS |
-| [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 Unity 6 demos exported to iOS |
-| [KXApp App Templates](https://github.com/kxbuild/kxbuild-app-templates) | Project and target templates for `kxapp project create` and `add-target` |
+| [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery) | 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData |
+| [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery) | 14 UIKit demos in Objective-C, every view built in code |
+| [Flutter Gallery](https://github.com/ikxapp/flutter-gallery) | Material and Cupertino widgets plus four complete sample apps |
+| [React Native Gallery](https://github.com/ikxapp/react-native-gallery) | 16 demos of React Native's built-in components and APIs |
+| [Expo Gallery](https://github.com/ikxapp/expo-gallery) | 22 Expo SDK modules: camera, sensors, location, SQLite and more |
+| [Kotlin Multiplatform Gallery](https://github.com/ikxapp/kotlin-multiplatform-gallery) | 21 Compose Multiplatform demos: Material 3, lists, animation, Canvas, UIKit and MapKit interop, Ktor |
+| [.NET MAUI Gallery](https://github.com/ikxapp/maui-gallery) | 53 .NET MAUI demos: layouts, controls, CollectionView, shapes, Blazor Hybrid, sensors, haptics, geolocation |
+| [Godot Gallery](https://github.com/ikxapp/godot-gallery) | 10 Godot 4 demos exported to iOS |
+| [Unity Gallery](https://github.com/ikxapp/unity-gallery) | 10 Unity 6 demos exported to iOS |
+| [KXApp App Templates](https://github.com/ikxapp/kxbuild-app-templates) | Project and target templates for `kxapp project create` and `add-target` |
 
 ## 📣 Feedback
 

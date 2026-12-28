@@ -332,16 +332,16 @@ keychain 文件夹里没有工程要求的类型或团队的证书。补上对�
 
 | 仓库 | 内容 |
 | --- | --- |
-| [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery) | 15 个 SwiftUI 示例：控件、列表、动画、手势、Swift Charts、MapKit、SwiftData |
-| [UIKit Gallery（Objective-C）](https://github.com/kxbuild/objc-gallery) | 14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建 |
-| [Flutter Gallery](https://github.com/kxbuild/flutter-gallery) | Material 与 Cupertino 组件，外加四个完整示例应用 |
-| [React Native Gallery](https://github.com/kxbuild/react-native-gallery) | 16 个 React Native 内置组件与 API 示例 |
-| [Expo Gallery](https://github.com/kxbuild/expo-gallery) | 22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等 |
-| [Kotlin Multiplatform Gallery](https://github.com/kxbuild/kotlin-multiplatform-gallery) | 21 个 Compose Multiplatform 示例：Material 3、列表、动画、Canvas、UIKit 与 MapKit 互操作、Ktor |
-| [.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) | 53 个 .NET MAUI 示例：布局、控件、CollectionView、图形、Blazor Hybrid、传感器、触感反馈、定位 |
-| [Godot Gallery](https://github.com/kxbuild/godot-gallery) | 10 个 Godot 4 示例，导出为 iOS 工程 |
-| [Unity Gallery](https://github.com/kxbuild/unity-gallery) | 10 个 Unity 6 示例，导出为 iOS 工程 |
-| [KXApp 应用模板](https://github.com/kxbuild/kxbuild-app-templates) | `kxapp project create` 和 `add-target` 使用的项目与 target 模板 |
+| [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery) | 15 个 SwiftUI 示例：控件、列表、动画、手势、Swift Charts、MapKit、SwiftData |
+| [UIKit Gallery（Objective-C）](https://github.com/ikxapp/objc-gallery) | 14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建 |
+| [Flutter Gallery](https://github.com/ikxapp/flutter-gallery) | Material 与 Cupertino 组件，外加四个完整示例应用 |
+| [React Native Gallery](https://github.com/ikxapp/react-native-gallery) | 16 个 React Native 内置组件与 API 示例 |
+| [Expo Gallery](https://github.com/ikxapp/expo-gallery) | 22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等 |
+| [Kotlin Multiplatform Gallery](https://github.com/ikxapp/kotlin-multiplatform-gallery) | 21 个 Compose Multiplatform 示例：Material 3、列表、动画、Canvas、UIKit 与 MapKit 互操作、Ktor |
+| [.NET MAUI Gallery](https://github.com/ikxapp/maui-gallery) | 53 个 .NET MAUI 示例：布局、控件、CollectionView、图形、Blazor Hybrid、传感器、触感反馈、定位 |
+| [Godot Gallery](https://github.com/ikxapp/godot-gallery) | 10 个 Godot 4 示例，导出为 iOS 工程 |
+| [Unity Gallery](https://github.com/ikxapp/unity-gallery) | 10 个 Unity 6 示例，导出为 iOS 工程 |
+| [KXApp 应用模板](https://github.com/ikxapp/kxbuild-app-templates) | `kxapp project create` 和 `add-target` 使用的项目与 target 模板 |
 
 ## 📣 反馈
 

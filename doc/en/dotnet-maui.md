@@ -64,4 +64,4 @@ Install the [KXApp extension](vscode.md), open the project folder, pick the iPho
 
 ## Sample app
 
-[.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) has 53 MAUI demos ready to build with the steps above.
+[.NET MAUI Gallery](https://github.com/ikxapp/maui-gallery) has 53 MAUI demos ready to build with the steps above.

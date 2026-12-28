@@ -179,5 +179,5 @@ KXApp works with NVDA, JAWS, Windows Narrator, Orca and VoiceOver.
 ## Links
 
 - Website and tutorials: [kxapp.com](https://www.kxapp.com)
-- Command-line guides for every project type: [github.com/kxbuild/kxbuild](../../README.md)
-- Report a problem: [Issues](https://github.com/kxbuild/kxbuild/issues)
+- Command-line guides for every project type: [github.com/ikxapp/kxbuild](../../README.md)
+- Report a problem: [Issues](https://github.com/ikxapp/kxbuild/issues)

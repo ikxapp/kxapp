@@ -64,4 +64,4 @@ dotnet publish -c Release
 
 ## 示例应用
 
-[.NET MAUI Gallery](https://github.com/kxbuild/maui-gallery) 包含 53 个 MAUI 示例，按上面的步骤即可构建。
+[.NET MAUI Gallery](https://github.com/ikxapp/maui-gallery) 包含 53 个 MAUI 示例，按上面的步骤即可构建。
