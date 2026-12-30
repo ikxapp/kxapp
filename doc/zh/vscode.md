@@ -179,5 +179,5 @@ KXApp 支持 NVDA、JAWS、Windows 讲述人、Orca 和 VoiceOver。
 ## 链接
 
 - 官网与教程：[kxapp.com](https://www.kxapp.com)
-- 各类项目的命令行指南：[github.com/ikxapp/kxbuild](../../README_zh.md)
-- 反馈问题：[Issues](https://github.com/ikxapp/kxbuild/issues)
+- 各类项目的命令行指南：[github.com/ikxapp/kxapp](../../README_zh.md)
+- 反馈问题：[Issues](https://github.com/ikxapp/kxapp/issues)
