@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/kxbuild-icon.svg" width="96" alt="kxapp" />
+<img src="images/kxapp-icon.svg" width="96" alt="kxapp" />
 
 # kxapp
 
@@ -341,7 +341,7 @@ keychain 文件夹里没有工程要求的类型或团队的证书。补上对�
 | [.NET MAUI Gallery](https://github.com/ikxapp/maui-gallery) | 53 个 .NET MAUI 示例：布局、控件、CollectionView、图形、Blazor Hybrid、传感器、触感反馈、定位 |
 | [Godot Gallery](https://github.com/ikxapp/godot-gallery) | 10 个 Godot 4 示例，导出为 iOS 工程 |
 | [Unity Gallery](https://github.com/ikxapp/unity-gallery) | 10 个 Unity 6 示例，导出为 iOS 工程 |
-| [KXApp 应用模板](https://github.com/ikxapp/kxbuild-app-templates) | `kxapp project create` 和 `add-target` 使用的项目与 target 模板 |
+| [KXApp 应用模板](https://github.com/ikxapp/kxapp-app-templates) | `kxapp project create` 和 `add-target` 使用的项目与 target 模板 |
 
 ## 📣 反馈
 

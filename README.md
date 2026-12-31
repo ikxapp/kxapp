@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/kxbuild-icon.svg" width="96" alt="kxapp" />
+<img src="images/kxapp-icon.svg" width="96" alt="kxapp" />
 
 # kxapp
 
@@ -341,7 +341,7 @@ These sample apps build and run on iPhone with kxapp from Windows, Linux or macO
 | [.NET MAUI Gallery](https://github.com/ikxapp/maui-gallery) | 53 .NET MAUI demos: layouts, controls, CollectionView, shapes, Blazor Hybrid, sensors, haptics, geolocation |
 | [Godot Gallery](https://github.com/ikxapp/godot-gallery) | 10 Godot 4 demos exported to iOS |
 | [Unity Gallery](https://github.com/ikxapp/unity-gallery) | 10 Unity 6 demos exported to iOS |
-| [KXApp App Templates](https://github.com/ikxapp/kxbuild-app-templates) | Project and target templates for `kxapp project create` and `add-target` |
+| [KXApp App Templates](https://github.com/ikxapp/kxapp-app-templates) | Project and target templates for `kxapp project create` and `add-target` |
 
 ## 📣 Feedback
 

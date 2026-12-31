@@ -1,5 +1,5 @@
-<svg role="img" aria-label="kxbuild" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-<title>kxbuild</title>
+<svg role="img" aria-label="kxapp" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>kxapp</title>
 <defs><linearGradient id="kbBg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1024"><stop offset="0" stop-color="#111a2e"/><stop offset="1" stop-color="#0b1220"/></linearGradient><clipPath id="kbClip"><rect width="1024" height="1024" rx="230"/></clipPath><filter id="kbGlow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="18"/></filter></defs>
 <rect width="1024" height="1024" rx="230" fill="url(#kbBg)"/>
 <g clip-path="url(#kbClip)">
