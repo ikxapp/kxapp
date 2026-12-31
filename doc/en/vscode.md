@@ -7,6 +7,48 @@ Press F5 and your app is built, signed, installed on the iPhone connected over U
 
 ![Press F5: the app starts on the iPhone, a tap stops it at a breakpoint in VS Code](../../images/vscode/hero.gif)
 
+## Install
+
+The extension drives the KXApp command-line tools, and they need the iOS SDK and Swift on your computer. Install these first, in this order. Most "Swift is not installed" messages come from a skipped step 2. The [install page](https://www.kxapp.com/install.html) describes every step in detail.
+
+**1. iOS SDK.** Download the iOS SDK files from the [install page](https://www.kxapp.com/install.html) and leave them in your Downloads folder. Do not unpack them.
+
+**2. Swift.** Skip this on a Mac that has Xcode.
+
+Windows (PowerShell). This also installs the Visual Studio C++ build tools, which Swift needs:
+
+```powershell
+irm https://www.kxapp.com/install-swift.ps1 | iex
+```
+
+Linux / macOS / WSL:
+
+```shell
+curl -fsSL https://www.kxapp.com/install-swift.sh | bash
+```
+
+What is already installed is skipped. The packages are large: if a download stops, run the command again and it continues where it stopped. If it keeps failing, the [install page](https://www.kxapp.com/install.html) has direct download links for installing by hand.
+
+**3. KXApp.**
+
+Windows (PowerShell):
+
+```powershell
+irm https://www.kxapp.com/install.ps1 | iex
+```
+
+Linux / macOS / WSL:
+
+```shell
+curl -fsSL https://www.kxapp.com/install.sh | bash
+```
+
+If the command asks for an install code, sign in on the [install page](https://www.kxapp.com/install.html) and copy the command from there.
+
+**4. Check.** Open a new terminal and run `kxapp doctor`. You are ready when every check passes.
+
+Installed the extension first? It offers the same steps: *Install KXApp* in the walkthrough, and **Install Swift** in the message it shows when Swift is the one step left.
+
 ## Features
 
 **Run and debug on a real iPhone.** F5 builds, signs and installs the app, then attaches the debugger. Set breakpoints in Swift and Objective-C, step through code, inspect variables (SwiftUI `@State` included) and use the Debug Console.
@@ -88,7 +130,7 @@ Step-by-step video tutorials for each stack are on [kxapp.com](https://www.kxapp
 
 The *Get Started with KXApp* walkthrough opens after you install the extension. It has four steps:
 
-1. **Set up the toolchain.** Click *Install KXApp*, then run *KXApp: Doctor* to check and fix your environment.
+1. **Set up the toolchain.** If you have not done the [Install](#install) steps above, click *Install KXApp*. When the extension says Swift is the one step left, click *Install Swift*. Then run *KXApp: Doctor* to check and fix your environment.
 2. **Activate your license.** Start a free trial on this device without an account, or sign in on the [website](https://www.kxapp.com) to see your license code and activate this machine with it.
 3. **Create or open a project.** Run *KXApp: New Project*, or open a folder with an .xcodeproj, .xcworkspace or Package.swift.
 4. **Select a device, build and debug.** Connect your iPhone over USB, tap *Trust This Computer*, turn on Developer Mode (Settings → Privacy & Security), and press F5.

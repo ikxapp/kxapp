@@ -7,6 +7,48 @@
 
 ![按 F5：应用在 iPhone 上启动，点一下就停在 VS Code 的断点上](../../images/vscode/hero.gif)
 
+## 安装
+
+插件通过 KXApp 命令行工具工作，这些工具需要电脑里有 iOS SDK 和 Swift。请先按下面的顺序装好。提示“没有安装 Swift”，多数是因为跳过了第 2 步。每一步的详细说明见[安装页](https://www.kxapp.com/zh/install.html)。
+
+**1. iOS SDK。** 在[安装页](https://www.kxapp.com/zh/install.html)下载 iOS SDK 文件，放在“下载”文件夹里，不用解压。
+
+**2. Swift。** 已经装了 Xcode 的 Mac 跳过这一步。
+
+Windows（PowerShell），会同时装好 Swift 需要的 Visual Studio C++ 生成工具：
+
+```powershell
+irm https://www.kxapp.com/install-swift.ps1 | iex
+```
+
+Linux / macOS / WSL：
+
+```shell
+curl -fsSL https://www.kxapp.com/install-swift.sh | bash
+```
+
+已经装好的会跳过。安装包较大，下载中断了，重新执行会接着下载。一直失败的话，[安装页](https://www.kxapp.com/zh/install.html)有安装包的直接下载链接，可以手动安装。
+
+**3. KXApp。**
+
+Windows（PowerShell）：
+
+```powershell
+irm https://www.kxapp.com/install.ps1 | iex
+```
+
+Linux / macOS / WSL：
+
+```shell
+curl -fsSL https://www.kxapp.com/install.sh | bash
+```
+
+如果命令要求安装码，请登录[安装页](https://www.kxapp.com/zh/install.html)，复制那里的命令。
+
+**4. 检查。** 新开一个终端执行 `kxapp doctor`，检查项全部通过就可以用了。
+
+先装了插件也没关系，插件里有同样的步骤：向导里的“安装 KXApp”，以及只差 Swift 时提示里的“安装 Swift”按钮。
+
 ## 功能
 
 **真机运行与调试。** 按 F5 构建、签名、安装并附加调试器。Swift 和 Objective-C 都能打断点、单步执行、查看变量（包括 SwiftUI 的 `@State`），也能在调试控制台里执行命令。
@@ -88,7 +130,7 @@ Icon Composer 的 `.icon` 文件也有专门的编辑器。
 
 装好插件后会打开“KXApp 快速上手”向导，共四步：
 
-1. **配置工具链。** 点击“安装 KXApp”，然后运行 *KXApp: Doctor* 检查并修复环境。
+1. **配置工具链。** 还没做上面[安装](#安装)几步的，点击“安装 KXApp”；插件提示只差 Swift 时，点“安装 Swift”。然后运行 *KXApp: Doctor* 检查并修复环境。
 2. **激活授权。** 不用注册就能在本机开始免费试用；也可以登录[官网](https://www.kxapp.com)查看授权码，再用它激活本机。
 3. **新建或打开项目。** 运行 *KXApp: New Project*，或打开包含 .xcodeproj、.xcworkspace 或 Package.swift 的文件夹。
 4. **选设备、构建、调试。** 用 USB 连接 iPhone，在手机上点“信任此电脑”，打开开发者模式（设置 → 隐私与安全性），然后按 F5。
