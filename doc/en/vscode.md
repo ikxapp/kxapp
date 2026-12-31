@@ -96,33 +96,11 @@ Icon Composer `.icon` files open in their own editor too.
 | **Expo**, **uni-app**, **Unity**, **CocoaPods**, **cocos2d-x**, **Cordova**, **Kotlin Multiplatform** | Build, run and debug on the iPhone |
 | **Cocos Creator** 3.8 / Cocos 4 | Build the iOS platform, run *KXApp: Doctor*, then build and run on the iPhone |
 
-**Objective-C** — stop at a breakpoint and look at `self`:
+Breakpoints in Objective-C, instant refresh on save in React Native and Flutter, and Godot, Cocos Creator, Cordova and uni-app projects running on the iPhone:
 
-![Objective-C breakpoint with the variables of self](../../images/vscode/stack-objc.gif)
+![Objective-C, React Native, Flutter, Godot, Cocos Creator, Cordova and uni-app in turn, each running on the iPhone](../../images/vscode/stacks.gif)
 
-**React Native** — save App.tsx and Fast Refresh updates the phone:
-
-![React Native Fast Refresh on the iPhone](../../images/vscode/stack-rn.gif)
-
-**Godot** — run an exported Godot game on the iPhone:
-
-![A Godot 3D scene running on the iPhone](../../images/vscode/stack-godot.gif)
-
-**Flutter** — save main.dart and hot reload updates the phone:
-
-![Flutter hot reload on the iPhone](../../images/vscode/stack-flutter.gif)
-
-**Cocos Creator** — change a TypeScript script, run cocos build, and run again:
-
-![A Cocos Creator script change on the iPhone](../../images/vscode/stack-cocoscreator.gif)
-
-**Cordova** — edit www/index.html, run cordova prepare ios, and run again:
-
-![Cordova page change on the iPhone](../../images/vscode/stack-cordova.gif)
-
-**uni-app** — export the Xcode project with the [HBuilderX plugin](https://www.kxapp.com/stacks/uni-app.html#hbuilderx), then open it here to run and debug the native layer on the iPhone:
-
-![A uni-app project exported and running on the iPhone](../../images/vscode/stack-uniapp.gif)
+**uni-app** — export the Xcode project with the [HBuilderX plugin](https://www.kxapp.com/stacks/uni-app.html#hbuilderx), then open it here to run and debug the native layer on the iPhone.
 
 Step-by-step video tutorials for each stack are on [kxapp.com](https://www.kxapp.com).
 
@@ -209,14 +187,6 @@ Send these to the agent as they are, with your own names filled in:
 | Add a dependency | Add the Alamofire Swift package to the project with kxapp and switch the network requests to it. |
 | Run tests | Run the tests on the iPhone and fix the failing ones. |
 | Publish | Build the App Store .ipa and upload it to App Store Connect. Do not submit it for review yet. |
-
-## Screen readers and keyboard
-
-KXApp works with NVDA, JAWS, Windows Narrator, Orca and VoiceOver.
-
-- In the Info.plist, String Catalog and Build Settings editors, move between rows with the arrow keys, press **F2** or **Enter** to edit a value and **Delete** to remove a row. The screen reader reads the whole row: key, value and, for translations, their state.
-- The KXApp status bar item and side bar read out the selected device, the build configuration and whether a build is running.
-- In a terminal, set `NO_COLOR=1` or `TERM=dumb` to get plain output without colors or progress redraws. Add `--json` to `kxapp` and `kxdevice` commands for output a script can read.
 
 ## Links
 

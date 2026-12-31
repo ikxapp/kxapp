@@ -96,33 +96,11 @@ Icon Composer 的 `.icon` 文件也有专门的编辑器。
 | **Expo**、**uni-app**、**Unity**、**CocoaPods**、**cocos2d-x**、**Cordova**、**Kotlin Multiplatform** | 在 iPhone 上构建、运行、调试 |
 | **Cocos Creator** 3.8 / Cocos 4 | 先构建 iOS 平台，再运行 *KXApp: Doctor*，然后在 iPhone 上构建、运行 |
 
-**Objective-C**：停在断点上，查看 `self` 的变量：
+Objective-C 断点调试，React Native 和 Flutter 保存即刷新，Godot、Cocos Creator、Cordova、uni-app 项目在 iPhone 上运行：
 
-![Objective-C 断点和 self 的变量](../../images/vscode/stack-objc.gif)
+![依次演示 Objective-C、React Native、Flutter、Godot、Cocos Creator、Cordova、uni-app 在 iPhone 上运行](../../images/vscode/stacks.gif)
 
-**React Native**：保存 App.tsx，手机上立刻热更新：
-
-![iPhone 上的 React Native 热更新](../../images/vscode/stack-rn.gif)
-
-**Godot**：把导出的 Godot 游戏跑在 iPhone 上：
-
-![Godot 3D 场景在 iPhone 上运行](../../images/vscode/stack-godot.gif)
-
-**Flutter**：保存 main.dart，手机上立即热重载：
-
-![iPhone 上的 Flutter 热重载](../../images/vscode/stack-flutter.gif)
-
-**Cocos Creator**：修改 TypeScript 脚本，运行 cocos build 后再运行：
-
-![iPhone 上改过脚本的 Cocos Creator 游戏](../../images/vscode/stack-cocoscreator.gif)
-
-**Cordova**：修改 www/index.html，运行 cordova prepare ios 后再运行：
-
-![iPhone 上更新后的 Cordova 页面](../../images/vscode/stack-cordova.gif)
-
-**uni-app**：用 [HBuilderX 插件](https://www.kxapp.com/zh/stacks/uni-app.html#hbuilderx)导出 Xcode 工程，在这里打开后到 iPhone 上运行，并调试原生层：
-
-![导出后在 iPhone 上运行的 uni-app 项目](../../images/vscode/stack-uniapp.gif)
+**uni-app**：用 [HBuilderX 插件](https://www.kxapp.com/zh/stacks/uni-app.html#hbuilderx)导出 Xcode 工程，在这里打开后到 iPhone 上运行，并调试原生层。
 
 各技术栈的分步视频教程见 [kxapp.com](https://www.kxapp.com)。
 
@@ -209,14 +187,6 @@ AI 编码代理写完代码后，可以用 KXApp 自己验证：构建应用、�
 | 加依赖 | 用 kxapp 给项目加上 Alamofire 这个 Swift Package，并把网络请求改成用它。 |
 | 跑测试 | 在 iPhone 上跑一遍测试，把失败的用例修好。 |
 | 上架 | 生成 App Store 的 .ipa 并上传到 App Store Connect，先不要提审。 |
-
-## 读屏软件与键盘操作
-
-KXApp 支持 NVDA、JAWS、Windows 讲述人、Orca 和 VoiceOver。
-
-- 在 Info.plist、String Catalog 和 Build Settings 编辑器里，用方向键在行之间移动，按 **F2** 或 **Enter** 编辑值，按 **Delete** 删除行。读屏软件会读出整行内容：键、值，翻译还会读出翻译状态。
-- KXApp 的状态栏和侧栏会读出当前设备、构建配置以及是否正在构建。
-- 在终端里设置 `NO_COLOR=1` 或 `TERM=dumb`，输出就是不带颜色、不原地刷新进度的纯文本。给 `kxapp` 和 `kxdevice` 命令加上 `--json`，可以得到便于脚本读取的输出。
 
 ## 链接
 
